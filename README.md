@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.png" alt="research-presentation-template" width="100%">
+</p>
+
 # research-presentation-template
 
 A template for **research talks**. Slides are React components on a fixed
@@ -112,6 +116,20 @@ hf upload <user>/<space> dist . --repo-type space
 
 Set `meta.url` in the config first so the social card resolves to an absolute
 URL, then `npm run og`.
+
+## Generated images
+
+```bash
+npm run og        # public/og.png    (1200x630 social card)
+npm run banner    # .github/banner.png (2400x760 wide banner)
+```
+
+Both read `presentation.config.json` and the **active theme's tokens** — parsed
+out of `src/themes/index.ts`, so there's one definition of the palette and the
+cards can't drift from the deck. Switch `theme` in the config and re-run to get
+matching art. `make_banner.py` takes overrides (`--title`, `--tagline`,
+`--mono-title`, `--out`) for a project banner rather than a talk banner. Needs
+`pip install pillow numpy`.
 
 ## License
 
