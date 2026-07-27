@@ -1,0 +1,27 @@
+{
+  "title": "Your Research Talk",
+  "titleAccent": "Talk",
+  "subtitle": "The one-sentence version of your contribution",
+  "authors": ["Your Name"],
+  "handle": "@yourhandle",
+  "venue": "Conference · Year",
+  "date": "2026",
+  "theme": "forge",
+  "defaultMode": "dark",
+  "links": {
+    "paper": "",
+    "code": "",
+    "site": ""
+  },
+  "meta": {
+    "description": "A research talk built with research-presentation-template.",
+    "url": "https://example.com/",
+    "ogImage": "og.png"
+  },
+  "export": {
+    "fileName": "Your-Research-Talk"
+  },
+  "deploy": {
+    "hfSpace": ""
+  }
+}
